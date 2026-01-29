@@ -1,0 +1,14 @@
+D:\Proger\KOD Backend\15.01\Task2\bin\Debug\net9.0\Task2.exe
+D:\Proger\KOD Backend\15.01\Task2\bin\Debug\net9.0\Task2.deps.json
+D:\Proger\KOD Backend\15.01\Task2\bin\Debug\net9.0\Task2.runtimeconfig.json
+D:\Proger\KOD Backend\15.01\Task2\bin\Debug\net9.0\Task2.dll
+D:\Proger\KOD Backend\15.01\Task2\bin\Debug\net9.0\Task2.pdb
+D:\Proger\KOD Backend\15.01\Task2\obj\Debug\net9.0\Task2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proger\KOD Backend\15.01\Task2\obj\Debug\net9.0\Task2.AssemblyInfoInputs.cache
+D:\Proger\KOD Backend\15.01\Task2\obj\Debug\net9.0\Task2.AssemblyInfo.cs
+D:\Proger\KOD Backend\15.01\Task2\obj\Debug\net9.0\Task2.csproj.CoreCompileInputs.cache
+D:\Proger\KOD Backend\15.01\Task2\obj\Debug\net9.0\Task2.dll
+D:\Proger\KOD Backend\15.01\Task2\obj\Debug\net9.0\refint\Task2.dll
+D:\Proger\KOD Backend\15.01\Task2\obj\Debug\net9.0\Task2.pdb
+D:\Proger\KOD Backend\15.01\Task2\obj\Debug\net9.0\Task2.genruntimeconfig.cache
+D:\Proger\KOD Backend\15.01\Task2\obj\Debug\net9.0\ref\Task2.dll

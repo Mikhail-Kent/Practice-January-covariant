@@ -1,0 +1,14 @@
+D:\Proger\KOD Backend\15.01\bin\Debug\net9.0\15.01.exe
+D:\Proger\KOD Backend\15.01\bin\Debug\net9.0\15.01.deps.json
+D:\Proger\KOD Backend\15.01\bin\Debug\net9.0\15.01.runtimeconfig.json
+D:\Proger\KOD Backend\15.01\bin\Debug\net9.0\15.01.dll
+D:\Proger\KOD Backend\15.01\bin\Debug\net9.0\15.01.pdb
+D:\Proger\KOD Backend\15.01\obj\Debug\net9.0\15.01.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proger\KOD Backend\15.01\obj\Debug\net9.0\15.01.AssemblyInfoInputs.cache
+D:\Proger\KOD Backend\15.01\obj\Debug\net9.0\15.01.AssemblyInfo.cs
+D:\Proger\KOD Backend\15.01\obj\Debug\net9.0\15.01.csproj.CoreCompileInputs.cache
+D:\Proger\KOD Backend\15.01\obj\Debug\net9.0\15.01.dll
+D:\Proger\KOD Backend\15.01\obj\Debug\net9.0\refint\15.01.dll
+D:\Proger\KOD Backend\15.01\obj\Debug\net9.0\15.01.pdb
+D:\Proger\KOD Backend\15.01\obj\Debug\net9.0\15.01.genruntimeconfig.cache
+D:\Proger\KOD Backend\15.01\obj\Debug\net9.0\ref\15.01.dll
